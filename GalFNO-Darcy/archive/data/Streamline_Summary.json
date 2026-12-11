@@ -1,0 +1,66 @@
+[
+  {
+    "r": 4,
+    "x_over_lambda": 10.0,
+    "n_fields": 20,
+    "n_fields_with_matches": 20,
+    "median_field_rms_error_over_lambda": 0.1534642693195934,
+    "matched_fraction": 1.0
+  },
+  {
+    "r": 4,
+    "x_over_lambda": 16.0,
+    "n_fields": 20,
+    "n_fields_with_matches": 20,
+    "median_field_rms_error_over_lambda": 0.2771388728546217,
+    "matched_fraction": 1.0
+  },
+  {
+    "r": 4,
+    "x_over_lambda": 22.0,
+    "n_fields": 20,
+    "n_fields_with_matches": 20,
+    "median_field_rms_error_over_lambda": 0.3095777480111629,
+    "matched_fraction": 1.0
+  },
+  {
+    "r": 4,
+    "x_over_lambda": 28.0,
+    "n_fields": 20,
+    "n_fields_with_matches": 20,
+    "median_field_rms_error_over_lambda": 0.31426063833844187,
+    "matched_fraction": 1.0
+  },
+  {
+    "r": 8,
+    "x_over_lambda": 10.0,
+    "n_fields": 20,
+    "n_fields_with_matches": 20,
+    "median_field_rms_error_over_lambda": 0.2586073328033457,
+    "matched_fraction": 1.0
+  },
+  {
+    "r": 8,
+    "x_over_lambda": 16.0,
+    "n_fields": 20,
+    "n_fields_with_matches": 20,
+    "median_field_rms_error_over_lambda": 0.4210568520252557,
+    "matched_fraction": 1.0
+  },
+  {
+    "r": 8,
+    "x_over_lambda": 22.0,
+    "n_fields": 20,
+    "n_fields_with_matches": 20,
+    "median_field_rms_error_over_lambda": 0.3877098485572328,
+    "matched_fraction": 1.0
+  },
+  {
+    "r": 8,
+    "x_over_lambda": 28.0,
+    "n_fields": 20,
+    "n_fields_with_matches": 20,
+    "median_field_rms_error_over_lambda": 0.3676234310324549,
+    "matched_fraction": 1.0
+  }
+]

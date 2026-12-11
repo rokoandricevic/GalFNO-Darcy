@@ -1,0 +1,2 @@
+evaluation,n,median_head_signed_error_pct,median_qx_plane_signed_error_pct,median_qy_pattern_signed_error_pct,pooled_head_rms_pct,pooled_qx_rms_pct,pooled_qy_rms_pct
+Table4_full_test,1200,-0.0036759113973238453,-0.015756184801127032,-0.25588432672976386,0.4076348869733812,2.452501567243968,5.108928758555698

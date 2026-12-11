@@ -1,0 +1,16 @@
+[
+  {
+    "after_epoch": 30,
+    "relative_training_geometry_change": 0.16759959013641576,
+    "complete_fraction_train": 0.9993039279513889,
+    "complete_fraction_validation": 0.99902099609375,
+    "complete_fraction_test_inputs": 0.99918212890625
+  },
+  {
+    "after_epoch": 60,
+    "relative_training_geometry_change": 0.048148187413948426,
+    "complete_fraction_train": 0.9994765218098959,
+    "complete_fraction_validation": 0.999189453125,
+    "complete_fraction_test_inputs": 0.999351806640625
+  }
+]

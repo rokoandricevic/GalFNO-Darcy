@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the accompanying GalFNO Darcy manuscript."
+title: "Geometry-Adaptive Learning Fourier Neural Operator for Darcy Flow in Heterogeneous Porous Media: Reproducibility Package"
+type: software
+authors:
+  - family-names: "Gotovac"
+    given-names: "Hrvoje"
+    orcid: "https://orcid.org/0000-0002-0262-8921"
+  - family-names: "Andričević"
+    given-names: "Roko"
+    orcid: "https://orcid.org/0000-0001-5759-3343"

@@ -1,0 +1,4 @@
+geometry,updates,n_fields,head_relative_rms_pct,qx_interior_relative_rms_pct,qy_interior_relative_rms_pct
+Straight paths (no updates),0,240,2.197375,6.197592,16.473043
+After one geometry update,1,240,0.942055,3.437808,10.037913
+After two geometry updates,2,240,0.811594,2.855311,8.361459

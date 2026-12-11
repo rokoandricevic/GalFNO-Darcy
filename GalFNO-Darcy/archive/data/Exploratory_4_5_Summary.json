@@ -1,0 +1,156 @@
+{
+  "case": "var_4_r5",
+  "n": 100,
+  "source_split": "inference",
+  "checkpoint_sha256": "861840151923e6e60d9b996d7b60488c6d57fde6676164f9c497d0952b0e48d6",
+  "epoch": 239,
+  "geometry_epoch": 150,
+  "dx": 0.4,
+  "dy": 0.4,
+  "U": 0.01953125,
+  "domain_in_lambda": [
+    25.6,
+    12.8
+  ],
+  "metric_order": [
+    "head_pct",
+    "qx_interior_pct",
+    "qy_interior_pct"
+  ],
+  "evaluation": "exploratory",
+  "prediction_rows": "See prediction_row (zero-based) in Retrace_Metrics.csv",
+  "method": "Start with straight rows. For each next pass, retrace the previous prediction's q/U, replace inputs[:,4:7], and predict again.",
+  "normalization": "Saved mu and sd from the same frozen checkpoint for every pass",
+  "scores": [
+    {
+      "retraces": 0,
+      "rms_pct": [
+        5.119891830931987,
+        11.49341364735012,
+        22.238980306395618
+      ],
+      "median_pct": [
+        3.8381012678146362,
+        10.652798652648926,
+        20.387816429138184
+      ],
+      "p95_pct": [
+        8.945285701751708,
+        16.148807048797607,
+        30.361491203308105
+      ],
+      "rms_cell_net_outflow_q_over_u": 0.015859952798262304
+    },
+    {
+      "retraces": 1,
+      "rms_pct": [
+        1.6151004673171618,
+        6.25058064631482,
+        12.279244929433624
+      ],
+      "median_pct": [
+        1.249333381652832,
+        5.737502574920654,
+        11.113093376159668
+      ],
+      "p95_pct": [
+        3.0085295796394345,
+        9.278018283843995,
+        18.201684856414794
+      ],
+      "rms_cell_net_outflow_q_over_u": 0.012231007751617493,
+      "rms_change_pp_from_previous": [
+        -3.5047913636148254,
+        -5.242833001035301,
+        -9.959735376961994
+      ],
+      "count_improved_vs_previous": [
+        99,
+        100,
+        100
+      ],
+      "count_worsened_vs_previous": [
+        1,
+        0,
+        0
+      ],
+      "mean_retrace_complete_fraction": 0.982161865234375,
+      "minimum_retrace_complete_fraction": 0.8111572265625,
+      "median_standardized_channel_change": 1.1696750418703215
+    },
+    {
+      "retraces": 2,
+      "rms_pct": [
+        1.5409018996879817,
+        5.639751388370787,
+        11.056193593991251
+      ],
+      "median_pct": [
+        1.0987768769264221,
+        5.063620567321777,
+        9.507438659667969
+      ],
+      "p95_pct": [
+        2.6080850362777706,
+        8.335487031936646,
+        16.302728652954098
+      ],
+      "rms_cell_net_outflow_q_over_u": 0.011556798183378623,
+      "rms_change_pp_from_previous": [
+        -0.07419856762918009,
+        -0.6108292579440331,
+        -1.2230513354423724
+      ],
+      "count_improved_vs_previous": [
+        65,
+        75,
+        81
+      ],
+      "count_worsened_vs_previous": [
+        35,
+        25,
+        19
+      ],
+      "mean_retrace_complete_fraction": 0.987027587890625,
+      "minimum_retrace_complete_fraction": 0.9451904296875,
+      "median_standardized_channel_change": 0.7195554316824615
+    },
+    {
+      "retraces": 3,
+      "rms_pct": [
+        2.3433377110245486,
+        7.242276073550567,
+        12.498076827436506
+      ],
+      "median_pct": [
+        1.042533278465271,
+        4.852997541427612,
+        9.137287139892578
+      ],
+      "p95_pct": [
+        2.6841012358665455,
+        8.1252646446228,
+        17.335765933990476
+      ],
+      "rms_cell_net_outflow_q_over_u": 0.013436368186809454,
+      "rms_change_pp_from_previous": [
+        0.8024358113365668,
+        1.6025246851797803,
+        1.441883233445255
+      ],
+      "count_improved_vs_previous": [
+        55,
+        66,
+        67
+      ],
+      "count_worsened_vs_previous": [
+        45,
+        34,
+        33
+      ],
+      "mean_retrace_complete_fraction": 0.98612060546875,
+      "minimum_retrace_complete_fraction": 0.9359130859375,
+      "median_standardized_channel_change": 0.5784199152537556
+    }
+  ]
+}

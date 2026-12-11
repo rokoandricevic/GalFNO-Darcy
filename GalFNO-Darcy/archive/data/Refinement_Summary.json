@@ -1,0 +1,89 @@
+{
+  "n": 20,
+  "smoke_test": false,
+  "metric_order": [
+    "head_pct",
+    "qx_interior_pct",
+    "qy_interior_pct"
+  ],
+  "all_pairs_included": true,
+  "stages": [
+    {
+      "retraces": 0,
+      "coarse_rms_pct": [
+        2.2346198878928396,
+        6.341347759541089,
+        15.408863668473858
+      ],
+      "fine_rms_pct": [
+        3.253822965632307,
+        16.809757934699377,
+        34.669057909656175
+      ],
+      "median_paired_fine_minus_coarse_pp": [
+        1.0449665784835815,
+        10.357607126235962,
+        19.431291580200195
+      ]
+    },
+    {
+      "retraces": 1,
+      "coarse_rms_pct": [
+        0.7203567032203039,
+        3.1727770602567755,
+        8.077421056257876
+      ],
+      "fine_rms_pct": [
+        2.122763631865766,
+        14.626055412636122,
+        31.927731548109804
+      ],
+      "median_paired_fine_minus_coarse_pp": [
+        1.339137241244316,
+        11.342380046844482,
+        23.78488564491272
+      ]
+    },
+    {
+      "retraces": 2,
+      "coarse_rms_pct": [
+        0.6023854118245949,
+        2.722069334625765,
+        6.8847391090827
+      ],
+      "fine_rms_pct": [
+        2.150017977480668,
+        14.82671419903753,
+        31.95929921701076
+      ],
+      "median_paired_fine_minus_coarse_pp": [
+        1.5161136090755463,
+        11.620286464691162,
+        25.796796321868896
+      ]
+    }
+  ],
+  "breakthrough": {
+    "particles_per_field": 5000,
+    "tau_per_tref": 24.0,
+    "coarse": {
+      "mean_arrival_by_cutoff_pct": [
+        100.0,
+        100.0
+      ],
+      "max_mean_btc_error_pp": 2.008999999999972,
+      "time_grid_normalized_mae_pp": 0.1020774999999992,
+      "paired_max_abs_error_p95_pp": 23.410999999999998
+    },
+    "fine": {
+      "mean_arrival_by_cutoff_pct": [
+        100.0,
+        100.0
+      ],
+      "max_mean_btc_error_pp": 4.9950000000000045,
+      "time_grid_normalized_mae_pp": 0.22079850000000004,
+      "paired_max_abs_error_p95_pp": 26.391000000000002
+    },
+    "max_mean_fipy_grid_change_pp": 1.0700000000000003
+  }
+}
