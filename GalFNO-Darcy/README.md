@@ -31,7 +31,7 @@ The smoke route uses real GSTools fields, FiPy reference solves and GalFNO train
 ## Model and data download
 
 The original checkpoint, saved geometry and prepared data are distributed separately.
-The archive DOI will be added here when the Darcy deposit is ready. It contains two
+The archive DOI https://doi.org/10.5281/zenodo.25101216. It contains two
 downloads:
 
 - `GalFNO_Darcy_Model_239_with_Geometry_150.zip` (extracts to `Model_239/`).
